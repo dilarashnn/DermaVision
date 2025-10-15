@@ -1,2 +1,2 @@
 # DermaVision
-A CNN-based project that classifies skin lesions from images using the HAM10000 dataset, enabling fast automated skin disease detection.
+DermaVision is a deep learning-based project for skin disease detection. Using the HAM10000 dataset, a Convolutional Neural Network (CNN) is trained to classify different types of skin lesions, including benign and malignant conditions. The model allows users to upload a skin image and receive a prediction of the lesion type, providing a quick and automated support tool for dermatological assessment.
